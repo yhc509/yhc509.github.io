@@ -87,7 +87,7 @@ Here is how the four tools compared on that task (5 runs each):
 | Wall time, median | 84.7 s | 232.8 s | 250.8 s | 181.6 s |
 | Cost, mean | $0.465 | $0.897 | $1.659 | $1.977 |
 
-On the three tasks where C# was allowed, the picture was much flatter. All four tools passed every run, and every agent ended up doing the work through 1–5 C# snippets whatever tool it had. Most of the time differences were within run-to-run noise, and cost mostly tracked how much context each tool loads up front. unity-cli-bridge had the smallest first-turn context of the four, about 14.1k tokens.
+On the three tasks where C# was allowed, the picture was much flatter. All four tools passed every run, and every agent ended up doing the work through 1 to 5 C# snippets whatever tool it had. Most of the time differences were within run-to-run noise, and cost mostly tracked how much context each tool loads up front. unity-cli-bridge had the smallest first-turn context of the four, about 14.1k tokens.
 
 The lesson I took from this: on scene work, most of the gap came from whether a tool's *read* output already contained the state the agent needed. When it didn't, the agent went digging through YAML, and time and cost multiplied. That held for my tool before the fix as much as for anyone else's.
 
@@ -103,7 +103,7 @@ I want to be direct about this part.
 
 - **I built the tool, wrote the benchmark, ran it, and fixed my own tool between rounds.** The other tools were measured once, as released, with no chance to tune against these tasks. I tried to keep it fair with fixed prompts, a hidden verifier and source isolation, but the bias is real.
 - **The before/after is not a general speed-up.** The fixes target failures I saw in this benchmark, and I re-measured on the same task. Read it as "this specific gap is closed".
-- **Small samples.** 5 runs per tool for s1q, 3 for the others, and 2 for the old baseline. One slow run moves a mean a lot, so treat differences of 10–20% as noise.
+- **Small samples.** 5 runs per tool for s1q, 3 for the others, and 2 for the old baseline. One slow run moves a mean a lot, so treat differences of 10 to 20% as noise.
 - **Narrow setup.** One model at one effort level, one client, one machine, one Unity version, four tasks on one project. A different model or client could rank the tools differently.
 
 The full tables, methodology and excluded runs are on the [wiki](https://github.com/yhc509/unity-cli-bridge/wiki/Benchmark-v0.5.6).

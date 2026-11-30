@@ -6,7 +6,7 @@ open: true
 type: article
 ---
 
-These days I run several bots on Grok Bot. They handle chores like mail, my calendar, X, and game jams, plus side project development and running this blog. My part is picking, approving, and judging the quality of what comes back. Here's what I handed off and how I split it up.
+These days I run several bots on Grok Bot. They handle chores like mail, my calendar, X, and game jams, plus side project development and running this blog. I pick, approve, and judge the quality of what comes back. Here's what I handed off and how I split it up.
 
 ## The daily routine is just morning and night
 
@@ -50,15 +50,15 @@ Now, when a job clearly belongs to a bot, I talk to that bot directly. Mail goes
 
 I don't split bots by rank or department. When a job keeps repeating or a specific purpose comes up, I make one bot for it. I had the main bot search for products a few times, and its context got messy. So I made Cart, a bot just for search. Glyph and the Blog bot came about the same way.
 
-I split them like this because learning builds up. On Grok Bot, each bot keeps its own conversations and memory. When one bot repeats the same job, what mistakes it made and what I pointed out stay with that bot. Over time I have to point out the same things less often.
+I split them like this because learning builds up. On Grok Bot, each bot keeps its own conversations and memory. When one bot repeats the same job, its mistakes and my feedback stay with that bot. Over time I have to point out the same things less often.
 
-Writing "think like a senior" in a prompt doesn't make it a senior. It gets better once a record of having done the same work builds up. The official docs also say that giving a bot a specific job, rather than making it general-purpose, makes it easier to reuse the context it has built up ([Grok Bot docs](https://docs.x.ai/grok-bot/bots)).
+Writing "think like a senior" in a prompt doesn't make it a senior. It gets better once it builds up a track record of doing the same work. The official docs also say that giving a bot a specific job, rather than making it general-purpose, makes it easier to reuse the context it has built up ([Grok Bot docs](https://docs.x.ai/grok-bot/bots)).
 
 ## Built-up memory gets cleaned up separately
 
 If memory only piles up, stale memories stay too. I set up separate bots for cleanup. Trim reads a bot's stored context and only suggests items to delete. Deleting happens after I approve. Lin looks for other bots wasting tokens and suggests replacing screen clicks with connectors or scripts.
 
-My personal context lives in a separate file on the Mac mini. It collects the information, preferences, and history that other agents like Claude Code, Codex, and dots need to know as well as Grok Bot. The bots only read it. When there's something to record, a bot suggests it, and once I approve, it gets written only through a set script.
+My personal context lives in a separate file on the Mac mini. It collects the information, preferences, and history that Grok Bot and other agents like Claude Code, Codex, and dots all need to know. The bots only read it. When there's something to record, a bot suggests it, and once I approve, it gets written only through a set script.
 
 ## Downsides
 
