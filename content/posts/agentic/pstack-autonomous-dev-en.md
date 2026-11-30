@@ -28,7 +28,7 @@ poteto says the point of pstack is to write less code, not more. The first princ
 
 > fearless parallelism
 
-The README says pstack lets you parallelize without fear, and it attaches a condition. You go deep on one agent first, and you have to be able to trust it to write good, verifiable code. Parallelism follows from trust. Getting one agent you can rely on comes before spinning up many.
+The README says pstack lets you parallelize without fear, with one condition. You go deep on one agent first, and you have to be able to trust it to write good, verifiable code. Parallelism follows from trust. Getting one agent you can rely on comes before spinning up many.
 
 ### 3. Done means actually checked
 
@@ -86,7 +86,7 @@ If nothing fits, the job is large, or you're stepping away and will check it lat
 
 Each principle is its own skill. There are 10 core, 6 architecture, 5 verification, 2 delegation, and 1 meta. poteto-mode reads the principles index when it starts, and its reply has to name which principle changed which decision. It can only cite principles it actually read in that session.
 
-Principles also have a particular way of being used. Chapter 8 of the guide explains that you don't invoke principles, you steer with their names. If the agent is about to bolt a fourth adapter onto three existing ones, you just say "subtract before you add." The name carries a full rule the agent has already read, so it lands more precisely than a paragraph of instructions.
+There's a specific way to use them. Chapter 8 of the guide explains that you don't invoke principles; you steer with their names. If the agent is about to bolt a fourth adapter onto three existing ones, you just say "subtract before you add." The name carries a full rule the agent has already read, so it lands more precisely than a paragraph of instructions.
 
 ### Situational skills
 
@@ -121,7 +121,7 @@ Until all four hold, run it while you watch.
 
 ### The overnight contract
 
-The handoff when you step away has four parts: the goal, the finish condition, what you've given permission for, and a way out when it gets stuck. "Going to bed" is a signal to stop asking and keep going. "Don't ask me before committing" answers ahead of time the permission the agent would otherwise stop for. And the escape hatch says that if it hits a genuine dead end, it should stop and write up why. The guide says that beats eight hours of creative goal reinterpretation.
+The handoff when you step away has four parts: the goal, the finish condition, what you've given permission for, and a way out when it gets stuck. "Going to bed" is a signal to stop asking and keep going. "Don't ask me before committing" grants upfront the permission the agent would otherwise stop to ask for. And the escape hatch says that if it hits a genuine dead end, it should stop and write up why. The guide says that beats eight hours of creative goal reinterpretation.
 
 The chapter ends with a warning:
 
@@ -153,7 +153,7 @@ Programs that run for days go to the Orchestrate playbook. One coordinator chat 
 
 > The brief is the product.
 
-The only thing the coordinator produces is the brief it hands each subagent. A worker can't ask the coordinator a question, so a vague brief fails quietly. That's why every brief carries the goal, the paths it may write, context, acceptance criteria, verify commands, a timebox, what's forbidden, and the report format. At the end come the standing orders: a numbered list with one constraint per line, such as model policy, the verification bar, and paths not to touch. That list is pasted verbatim into every new spawn and every resume. Directives decay across resumes, and each one that drops costs a human turn.
+The only thing the coordinator produces is the brief it hands each subagent. A worker can't ask the coordinator a question, so a vague brief fails silently. That's why every brief carries the goal, the paths it may write, context, acceptance criteria, verify commands, a timebox, what's forbidden, and the report format. At the end come the standing orders: a numbered list with one constraint per line, such as model policy, the verification bar, and paths not to touch. That list is pasted verbatim into every new spawn and every resume. Directives decay across resumes, and each one that drops costs a human turn.
 
 ### Nobody merges their own code on their own say-so
 
@@ -194,6 +194,6 @@ I wanted to apply pstack conservatively at first, so I turned off Never Block on
 
 I haven't decided whether to keep my adapted version or switch to the original plugin, which now officially supports Claude Code. That needs a closer look.
 
-Watching a session that has run for nearly two weeks, it seems to judge on its own based on the instructions I've built up over time.
+Watching this session run for nearly two weeks, I think it's judging on its own based on the instructions I've built up over time.
 
 On the surface, "use the tokens" is exactly the kind of instruction the guide warns about. Time isn't a finish condition, and this instruction has none. I think it works well anyway, and precisely because of pstack. In pstack the agent sets its own finish conditions and owns them. So even a vague instruction gets turned into small goals it can check, and it works through them one at a time.
