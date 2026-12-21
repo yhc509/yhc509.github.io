@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 185" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#55677d"/>
+    </marker>
+    <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#2e9e5b"/>
+    </marker>
+  </defs>
+
+  <rect x="10" y="16" width="182" height="94" rx="12" fill="#fceceb" stroke="#b03a2e" stroke-width="2"/>
+  <text x="101" y="54" text-anchor="middle" font-size="18.5" font-weight="700" fill="#b03a2e">실패</text>
+  <text x="101" y="82" text-anchor="middle" font-size="14" fill="#7a2c24">어느 단계에서?</text>
+
+  <line x1="196" y1="63" x2="228" y2="63" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="234" y="16" width="182" height="94" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="325" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#1e3a5f">타임라인 확인</text>
+  <text x="325" y="82" text-anchor="middle" font-size="14" fill="#55677d">직전 행동 추적</text>
+
+  <line x1="420" y1="63" x2="452" y2="63" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="458" y="16" width="194" height="94" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="555" y="50" text-anchor="middle" font-size="18" font-weight="700" fill="#1e3a5f">그 순간 확인</text>
+  <text x="555" y="76" text-anchor="middle" font-size="13.5" fill="#55677d">UI 상태 · 스크린샷</text>
+  <text x="555" y="96" text-anchor="middle" font-size="13.5" fill="#55677d">에러 로그</text>
+
+  <line x1="656" y1="63" x2="688" y2="63" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="694" y="16" width="176" height="94" rx="12" fill="#1e3a5f" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="782" y="69" text-anchor="middle" font-size="18.5" font-weight="700" fill="#ffffff">원인 분류</text>
+
+  <line x1="874" y1="63" x2="906" y2="63" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="912" y="16" width="178" height="94" rx="12" fill="#e9f6ee" stroke="#2e9e5b" stroke-width="2"/>
+  <text x="1001" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#175c33">수정 · 재실행</text>
+  <text x="1001" y="82" text-anchor="middle" font-size="13.5" fill="#4a7a5c">결함 의심은 보고</text>
+
+  <!-- Loop back -->
+  <path d="M1001,110 L1001,158 L101,158 L101,116" fill="none" stroke="#2e9e5b" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#arg)"/>
+  <rect x="466" y="142" width="168" height="28" rx="6" fill="#ffffff"/>
+  <text x="550" y="161" text-anchor="middle" font-size="14.5" font-weight="700" fill="#175c33">통과할 때까지 반복</text>
+</svg>

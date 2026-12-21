@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#55677d"/>
+    </marker>
+  </defs>
+
+  <rect x="10" y="54" width="215" height="112" rx="12" fill="#e9f6ee" stroke="#2e9e5b" stroke-width="2"/>
+  <text x="117" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#175c33">AI Agent</text>
+  <text x="117" y="124" text-anchor="middle" font-size="13.5" fill="#4a7a5c">Calls the runner</text>
+  <text x="117" y="145" text-anchor="middle" font-size="13.5" fill="#4a7a5c">from a PC terminal</text>
+
+  <line x1="229" y1="110" x2="269" y2="110" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="275" y="54" width="220" height="112" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="385" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#1e3a5f">PC Runner</text>
+  <text x="385" y="124" text-anchor="middle" font-size="13.5" fill="#55677d">Connects to target,</text>
+  <text x="385" y="145" text-anchor="middle" font-size="13.5" fill="#55677d">sends commands &amp; reads output</text>
+
+  <path d="M495,90 L535,54 L568,54" fill="none" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="574" y="14" width="235" height="84" rx="12" fill="#f4f7fb" stroke="#2a7ae2" stroke-width="1.8"/>
+  <text x="691" y="48" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a5f">USB Port Forward / TCP</text>
+  <text x="691" y="74" text-anchor="middle" font-size="13" fill="#55677d">Per-session rotating auth code</text>
+
+  <line x1="813" y1="56" x2="852" y2="56" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="858" y="14" width="232" height="84" rx="12" fill="#1e3a5f" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="974" y="48" text-anchor="middle" font-size="16.5" font-weight="700" fill="#ffffff">Device App (Test Build)</text>
+  <text x="974" y="74" text-anchor="middle" font-size="13" fill="#cfe0f5">Port opens only when toggled on</text>
+
+  <path d="M495,130 L535,164 L568,164" fill="none" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="574" y="122" width="235" height="84" rx="12" fill="#f4f7fb" stroke="#2a7ae2" stroke-width="1.8"/>
+  <text x="691" y="156" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a5f">File IPC</text>
+  <text x="691" y="182" text-anchor="middle" font-size="13" fill="#55677d">Local file exchange on same PC</text>
+
+  <line x1="813" y1="164" x2="852" y2="164" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="858" y="122" width="232" height="84" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="974" y="156" text-anchor="middle" font-size="16.5" font-weight="700" fill="#1e3a5f">Game Editor</text>
+  <text x="974" y="182" text-anchor="middle" font-size="13" fill="#55677d">Local runs &amp; fast iteration</text>
+</svg>

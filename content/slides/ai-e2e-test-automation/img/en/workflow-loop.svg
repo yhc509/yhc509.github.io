@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 285" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#55677d"/>
+    </marker>
+    <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#2e9e5b"/>
+    </marker>
+    <marker id="aro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect x="10" y="16" width="242" height="128" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="131" y="50" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a5f">1. Set Expectations</text>
+  <text x="131" y="76" text-anchor="middle" font-size="13" fill="#55677d">Specs · code · live play</text>
+  <line x1="28" y1="90" x2="234" y2="90" stroke="#dbe4f0" stroke-width="1"/>
+  <text x="131" y="114" text-anchor="middle" font-size="12.5" fill="#1e3a5f">AI checks / Human resolves gaps</text>
+
+  <line x1="256" y1="80" x2="288" y2="80" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="294" y="16" width="242" height="128" rx="12" fill="#e9f6ee" stroke="#2e9e5b" stroke-width="2"/>
+  <text x="415" y="50" text-anchor="middle" font-size="17" font-weight="700" fill="#175c33">2. Write Scenario</text>
+  <text x="415" y="76" text-anchor="middle" font-size="13" fill="#4a7a5c">Request → compose Steps</text>
+  <line x1="312" y1="90" x2="518" y2="90" stroke="#cce5d5" stroke-width="1"/>
+  <text x="415" y="114" text-anchor="middle" font-size="12.5" fill="#175c33">Verify entry/exit in code</text>
+
+  <line x1="540" y1="80" x2="572" y2="80" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="578" y="16" width="242" height="128" rx="12" fill="#eef4fb" stroke="#2a7ae2" stroke-width="2"/>
+  <text x="699" y="50" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a5f">3. Run &amp; Diagnose</text>
+  <text x="699" y="76" text-anchor="middle" font-size="13" fill="#55677d">Execute · classify failures</text>
+  <line x1="596" y1="90" x2="802" y2="90" stroke="#dbe4f0" stroke-width="1"/>
+  <text x="699" y="114" text-anchor="middle" font-size="12.5" fill="#1e3a5f">Fix script / escalate bugs</text>
+
+  <line x1="824" y1="80" x2="856" y2="80" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="862" y="16" width="228" height="128" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="976" y="50" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a5f">4. Report &amp; Verdict</text>
+  <text x="976" y="76" text-anchor="middle" font-size="13" fill="#55677d">Expected vs actual + source</text>
+  <line x1="880" y1="90" x2="1072" y2="90" stroke="#dbe4f0" stroke-width="1"/>
+  <text x="976" y="114" text-anchor="middle" font-size="12.5" fill="#1e3a5f">Human judges bugs &amp; edge cases</text>
+
+  <path d="M699,144 L699,188 L415,188 L415,150" fill="none" stroke="#2e9e5b" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#arg)"/>
+  <rect x="462" y="172" width="190" height="28" rx="6" fill="#ffffff"/>
+  <text x="557" y="191" text-anchor="middle" font-size="13.5" font-weight="700" fill="#175c33">Fix scenario &amp; rerun</text>
+
+  <rect x="255" y="220" width="590" height="52" rx="10" fill="#fdf3e0" stroke="#f5a623" stroke-width="1.8"/>
+  <text x="550" y="252" text-anchor="middle" font-size="15" font-weight="700" fill="#8a5a00">Feedback &amp; failure cases → update procedure docs immediately</text>
+
+  <path d="M976,144 L976,246 L851,246" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#aro)"/>
+  <path d="M255,246 L131,246 L131,150" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#aro)"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 215" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#55677d"/>
+    </marker>
+  </defs>
+
+  <!-- Box 1: Virtual finger -->
+  <rect x="10" y="14" width="330" height="186" rx="14" fill="#f4f7fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="175" y="54" text-anchor="middle" font-size="19" font-weight="700" fill="#1e3a5f">가상 손가락</text>
+  <text x="175" y="84" text-anchor="middle" font-size="14.5" fill="#55677d">프레임마다 위치와 상태를 만든다</text>
+
+  <rect x="30" y="114" width="60" height="44" rx="7" fill="#2a7ae2"/>
+  <text x="60" y="142" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">누름</text>
+
+  <rect x="94" y="114" width="108" height="44" rx="7" fill="#175c33"/>
+  <text x="148" y="142" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">이동 →→</text>
+
+  <rect x="206" y="114" width="60" height="44" rx="7" fill="#55677d"/>
+  <text x="236" y="142" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">멈춤</text>
+
+  <rect x="270" y="114" width="52" height="44" rx="7" fill="#b03a2e"/>
+  <text x="296" y="142" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">뗌</text>
+
+  <line x1="346" y1="107" x2="384" y2="107" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- Box 2: Platform conversion -->
+  <rect x="392" y="14" width="330" height="186" rx="14" fill="#f4f7fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="557" y="48" text-anchor="middle" font-size="18.5" font-weight="700" fill="#1e3a5f">플랫폼별 터치 형식으로 변환</text>
+
+  <rect x="414" y="66" width="286" height="34" rx="7" fill="#ffffff" stroke="#dbe4f0" stroke-width="1.4"/>
+  <text x="557" y="88" text-anchor="middle" font-size="14.5" fill="#1e3a5f">Android · MotionEvent</text>
+
+  <rect x="414" y="108" width="286" height="34" rx="7" fill="#ffffff" stroke="#dbe4f0" stroke-width="1.4"/>
+  <text x="557" y="130" text-anchor="middle" font-size="14.5" fill="#1e3a5f">iOS · UITouch</text>
+
+  <rect x="414" y="150" width="286" height="34" rx="7" fill="#ffffff" stroke="#dbe4f0" stroke-width="1.4"/>
+  <text x="557" y="172" text-anchor="middle" font-size="14.5" fill="#1e3a5f">에디터 · Unity Touch (시뮬레이터 입구)</text>
+
+  <line x1="728" y1="107" x2="766" y2="107" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- Box 3: Real touch entry -->
+  <rect x="774" y="14" width="316" height="186" rx="14" fill="#1e3a5f" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="932" y="76" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">실제 터치 입구</text>
+  <text x="932" y="114" text-anchor="middle" font-size="15" fill="#cfe0f5">사람 손가락이 들어오는 경로와 같다</text>
+  <text x="932" y="142" text-anchor="middle" font-size="15" fill="#cfe0f5">게임 로직은 둘을 구분하지 못한다</text>
+</svg>
