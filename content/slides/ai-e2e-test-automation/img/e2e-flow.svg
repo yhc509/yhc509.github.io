@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 110" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#7a92ad"/>
+    </marker>
+  </defs>
+
+  <rect x="8" y="22" width="142" height="66" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="1.8"/>
+  <text x="79" y="61" text-anchor="middle" font-size="18" font-weight="600" fill="#1e3a5f">로그인</text>
+
+  <line x1="154" y1="55" x2="184" y2="55" stroke="#7a92ad" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="190" y="22" width="142" height="66" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="1.8"/>
+  <text x="261" y="61" text-anchor="middle" font-size="18" font-weight="600" fill="#1e3a5f">튜토리얼</text>
+
+  <line x1="336" y1="55" x2="366" y2="55" stroke="#7a92ad" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="372" y="22" width="142" height="66" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="1.8"/>
+  <text x="443" y="61" text-anchor="middle" font-size="18" font-weight="600" fill="#1e3a5f">로비</text>
+
+  <line x1="518" y1="55" x2="548" y2="55" stroke="#7a92ad" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="554" y="22" width="146" height="66" rx="12" fill="#1e3a5f" stroke="#1e3a5f" stroke-width="1.8"/>
+  <text x="627" y="61" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">상점 구매</text>
+
+  <line x1="704" y1="55" x2="734" y2="55" stroke="#7a92ad" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="740" y="22" width="148" height="66" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="1.8"/>
+  <text x="814" y="61" text-anchor="middle" font-size="18" font-weight="600" fill="#1e3a5f">인벤토리</text>
+
+  <line x1="892" y1="55" x2="922" y2="55" stroke="#7a92ad" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="928" y="22" width="144" height="66" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="1.8"/>
+  <text x="1000" y="61" text-anchor="middle" font-size="18" font-weight="600" fill="#1e3a5f">재시작 확인</text>
+</svg>

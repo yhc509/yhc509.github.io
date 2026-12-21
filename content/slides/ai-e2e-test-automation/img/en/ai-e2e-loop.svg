@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 245" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#55677d"/>
+    </marker>
+    <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#2e9e5b"/>
+    </marker>
+    <marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#2a7ae2"/>
+    </marker>
+  </defs>
+
+  <rect x="10" y="16" width="230" height="92" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="125" y="54" text-anchor="middle" font-size="18.5" font-weight="700" fill="#1e3a5f">Test Request</text>
+  <text x="125" y="84" text-anchor="middle" font-size="14.5" fill="#55677d">Human</text>
+
+  <line x1="244" y1="62" x2="286" y2="62" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="292" y="16" width="230" height="92" rx="12" fill="#e9f6ee" stroke="#2e9e5b" stroke-width="2"/>
+  <text x="407" y="54" text-anchor="middle" font-size="18.5" font-weight="700" fill="#175c33">Write Scenario</text>
+  <text x="407" y="84" text-anchor="middle" font-size="14.5" fill="#4a7a5c">AI</text>
+
+  <line x1="526" y1="62" x2="568" y2="62" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="574" y="16" width="230" height="92" rx="12" fill="#1e3a5f" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="689" y="54" text-anchor="middle" font-size="18.5" font-weight="700" fill="#ffffff">Run Test</text>
+  <text x="689" y="84" text-anchor="middle" font-size="14.5" fill="#cfe0f5">Editor · Device</text>
+
+  <line x1="808" y1="62" x2="850" y2="62" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="856" y="16" width="230" height="92" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="971" y="54" text-anchor="middle" font-size="18.5" font-weight="700" fill="#1e3a5f">Report</text>
+  <text x="971" y="84" text-anchor="middle" font-size="14.5" fill="#55677d">Expected vs Actual</text>
+
+  <path d="M971,108 L971,158 L407,158 L407,114" fill="none" stroke="#2e9e5b" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#arg)"/>
+  <rect x="572" y="142" width="234" height="30" rx="6" fill="#ffffff"/>
+  <text x="689" y="163" text-anchor="middle" font-size="14.5" font-weight="700" fill="#175c33">AI fixes scenario &amp; reruns</text>
+
+  <path d="M998,108 L998,216 L125,216 L125,114" fill="none" stroke="#2a7ae2" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#arb)"/>
+  <rect x="448" y="200" width="226" height="30" rx="6" fill="#ffffff"/>
+  <text x="561" y="221" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e3a5f">Human reviews &amp; decides</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 215" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#55677d"/>
+    </marker>
+  </defs>
+
+  <rect x="10" y="14" width="330" height="186" rx="14" fill="#f4f7fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="175" y="54" text-anchor="middle" font-size="18.5" font-weight="700" fill="#1e3a5f">Virtual Finger</text>
+  <text x="175" y="84" text-anchor="middle" font-size="13.5" fill="#55677d">Generates position &amp; phase each frame</text>
+
+  <rect x="26" y="114" width="66" height="44" rx="7" fill="#2a7ae2"/>
+  <text x="59" y="141" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Down</text>
+
+  <rect x="96" y="114" width="96" height="44" rx="7" fill="#175c33"/>
+  <text x="144" y="141" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Move →→</text>
+
+  <rect x="196" y="114" width="66" height="44" rx="7" fill="#55677d"/>
+  <text x="229" y="141" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Hold</text>
+
+  <rect x="266" y="114" width="58" height="44" rx="7" fill="#b03a2e"/>
+  <text x="295" y="141" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Up</text>
+
+  <line x1="346" y1="107" x2="384" y2="107" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="392" y="14" width="330" height="186" rx="14" fill="#f4f7fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="557" y="48" text-anchor="middle" font-size="17.5" font-weight="700" fill="#1e3a5f">Platform Touch Conversion</text>
+
+  <rect x="414" y="66" width="286" height="34" rx="7" fill="#ffffff" stroke="#dbe4f0" stroke-width="1.4"/>
+  <text x="557" y="88" text-anchor="middle" font-size="14" fill="#1e3a5f">Android · MotionEvent</text>
+
+  <rect x="414" y="108" width="286" height="34" rx="7" fill="#ffffff" stroke="#dbe4f0" stroke-width="1.4"/>
+  <text x="557" y="130" text-anchor="middle" font-size="14" fill="#1e3a5f">iOS · UITouch</text>
+
+  <rect x="414" y="150" width="286" height="34" rx="7" fill="#ffffff" stroke="#dbe4f0" stroke-width="1.4"/>
+  <text x="557" y="172" text-anchor="middle" font-size="14" fill="#1e3a5f">Editor · Unity Touch (simulator entry)</text>
+
+  <line x1="728" y1="107" x2="766" y2="107" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="774" y="14" width="316" height="186" rx="14" fill="#1e3a5f" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="932" y="76" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Real Touch Entry Point</text>
+  <text x="932" y="114" text-anchor="middle" font-size="14" fill="#cfe0f5">Same path as a human finger</text>
+  <text x="932" y="142" text-anchor="middle" font-size="14" fill="#cfe0f5">Game logic cannot tell them apart</text>
+</svg>

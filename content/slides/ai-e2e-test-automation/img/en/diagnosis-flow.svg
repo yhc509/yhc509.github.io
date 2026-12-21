@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 185" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#55677d"/>
+    </marker>
+    <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#2e9e5b"/>
+    </marker>
+  </defs>
+
+  <rect x="10" y="16" width="182" height="94" rx="12" fill="#fceceb" stroke="#b03a2e" stroke-width="2"/>
+  <text x="101" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#b03a2e">Failure</text>
+  <text x="101" y="82" text-anchor="middle" font-size="13.5" fill="#7a2c24">Which step failed?</text>
+
+  <line x1="196" y1="63" x2="228" y2="63" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="234" y="16" width="182" height="94" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="325" y="54" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a5f">Check Timeline</text>
+  <text x="325" y="82" text-anchor="middle" font-size="13.5" fill="#55677d">Recent actions</text>
+
+  <line x1="420" y1="63" x2="452" y2="63" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="458" y="16" width="194" height="94" rx="12" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="555" y="50" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a5f">Inspect Moment</text>
+  <text x="555" y="76" text-anchor="middle" font-size="13" fill="#55677d">UI state · screenshot</text>
+  <text x="555" y="96" text-anchor="middle" font-size="13" fill="#55677d">error logs</text>
+
+  <line x1="656" y1="63" x2="688" y2="63" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="694" y="16" width="176" height="94" rx="12" fill="#1e3a5f" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="782" y="69" text-anchor="middle" font-size="17.5" font-weight="700" fill="#ffffff">Classify Cause</text>
+
+  <line x1="874" y1="63" x2="906" y2="63" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="912" y="16" width="178" height="94" rx="12" fill="#e9f6ee" stroke="#2e9e5b" stroke-width="2"/>
+  <text x="1001" y="54" text-anchor="middle" font-size="17" font-weight="700" fill="#175c33">Fix &amp; Rerun</text>
+  <text x="1001" y="82" text-anchor="middle" font-size="13" fill="#4a7a5c">Escalate likely bugs</text>
+
+  <path d="M1001,110 L1001,158 L101,158 L101,116" fill="none" stroke="#2e9e5b" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#arg)"/>
+  <rect x="466" y="142" width="168" height="28" rx="6" fill="#ffffff"/>
+  <text x="550" y="161" text-anchor="middle" font-size="14" font-weight="700" fill="#175c33">Repeat until pass</text>
+</svg>

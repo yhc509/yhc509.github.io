@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0L10,5L0,10z" fill="#55677d"/>
+    </marker>
+  </defs>
+
+  <rect x="10" y="20" width="270" height="175" rx="14" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="145" y="68" text-anchor="middle" font-size="21" font-weight="700" fill="#1e3a5f">Human</text>
+  <text x="145" y="108" text-anchor="middle" font-size="15" fill="#3b4d63">Requests tests in plain text</text>
+  <text x="145" y="138" text-anchor="middle" font-size="15" fill="#3b4d63">Reviews report &amp; decides</text>
+
+  <line x1="286" y1="84" x2="404" y2="84" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="345" y="72" text-anchor="middle" font-size="14" fill="#55677d">Request</text>
+  <line x1="408" y1="132" x2="290" y2="132" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="349" y="156" text-anchor="middle" font-size="14" fill="#55677d">Report</text>
+
+  <rect x="415" y="20" width="270" height="175" rx="14" fill="#e9f6ee" stroke="#2e9e5b" stroke-width="2"/>
+  <text x="550" y="68" text-anchor="middle" font-size="21" font-weight="700" fill="#175c33">Agent</text>
+  <text x="550" y="108" text-anchor="middle" font-size="15" fill="#2e5940">Writes &amp; fixes scenarios</text>
+  <text x="550" y="138" text-anchor="middle" font-size="15" fill="#2e5940">Sends commands · diagnoses</text>
+
+  <line x1="691" y1="84" x2="809" y2="84" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="750" y="72" text-anchor="middle" font-size="13.5" fill="#55677d">Commands (step by step)</text>
+  <line x1="813" y1="132" x2="695" y2="132" stroke="#55677d" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="754" y="156" text-anchor="middle" font-size="13.5" fill="#55677d">Results · screenshots</text>
+
+  <rect x="820" y="20" width="270" height="175" rx="14" fill="#eef4fb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="955" y="68" text-anchor="middle" font-size="21" font-weight="700" fill="#1e3a5f">Device · Editor</text>
+  <text x="955" y="108" text-anchor="middle" font-size="15" fill="#3b4d63">In-build test code executes</text>
+  <text x="955" y="138" text-anchor="middle" font-size="15" fill="#3b4d63">taps, drags &amp; state reads</text>
+</svg>
