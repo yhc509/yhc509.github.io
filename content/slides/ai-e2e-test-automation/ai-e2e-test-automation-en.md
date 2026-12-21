@@ -1,6 +1,6 @@
 ---
 title: "AI E2E Test Automation System"
-date: 2026-12
+date: 2026-10
 description: "An architecture for giving AI agents hands (input) and eyes (state and screenshots) inside a game, combining exploratory runs, deterministic scripts, and self-diagnosis loops."
 marp: true
 theme: presentation
@@ -47,7 +47,7 @@ style: |
 
 Giving AI agents hands and eyes inside a game
 
-2026-12
+2026-10
 
 ---
 

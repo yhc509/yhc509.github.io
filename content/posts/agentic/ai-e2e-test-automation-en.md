@@ -1,6 +1,6 @@
 ---
 title: "Game AI E2E Test Automation Design Note: Giving Agents Hands and Eyes"
-date: "2026-12-21"
+date: "2026-10-30"
 description: "A design note on how to give AI agents input (hands) and same-frame observation (eyes) inside a game client, pairing exploratory runs with external regression scripts and a self-diagnosis loop."
 open: false
 type: article

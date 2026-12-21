@@ -1,6 +1,6 @@
 ---
 title: "게임 AI E2E 테스트 자동화 설계 노트: 에이전트에게 손과 눈을 주는 구조"
-date: "2026-12-21"
+date: "2026-10-30"
 description: "Playwright와 pytest가 통하지 않는 게임 클라이언트에서 AI 에이전트가 직접 화면을 보고 조작하며 회귀 시나리오를 유지보수하는 E2E 테스트 자동화 구조를 정리한 설계 노트."
 open: false
 type: article
